@@ -1,0 +1,39 @@
+#create account of textbook purchases
+txt_books={"maths":250,"physics":300,"computers":450}
+print(txt_books,"\n")
+
+#(a) you found that the cost of physicas books was entered wrong it was acctually 200
+txt_books["physics"]=200
+print(f'Updates marks of physics: {txt_books}')
+
+#b. you have to add the cost of 2 more books to the dict
+
+#c.print the cost of the book entered by the user
+
+#d.print all the books and thier cost
+
+#Count the occurrence of each vowel in the string made by the user
+InputStr=input("Enter the string: ")
+vowels={"A":0, "E":0, "I":0, "O":0, "U":0, "a":0, "e":0, "i":0, "o":0, "u":0}
+
+for j in InputStr:
+    if j in vowels:
+        vowels[j] += 1
+
+print(vowels)
+
+#count total vowls and constanats in a string
+inputs=input("Enter the string: ")
+Vowels=0
+Constanants=0
+
+for i in inputs:
+    if i.isalpha():
+        if i.lower() in "aeiou":
+            Vowels += 1
+
+        else:
+            Constanants += 1
+
+print("Vowels: ",Vowels)
+print("Constanants: ",Constanants)
