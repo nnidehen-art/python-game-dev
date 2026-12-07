@@ -6,18 +6,26 @@ HEIGHT=500
 msg=""
 alien=Actor("alien")
 def draw():
-    pass
-
-
+    screen.clear()
+    #to change screen color every time you click on the screen
+    screen_color=['blue','green','purple','brown','grey','orange']
+    screen.fill((screen_color[random.randint(0,5)]))
+    alien.draw()
+    screen.draw.text(msg,center=(250,15),fontsize=30,color="red")
 
 def place_alien():
-    pass
+    alien.x=random.randint(50,WIDTH-50)
+    alien.y=random.randint(50,HEIGHT-50)
 
 def on_mouse_down(pos):
-    pass
+    global msg
+    if alien.collidepoint(pos):
+        msg="Good Shot,\nYou hit the alien!"
+        place_alien()
+    else:
+        msg="You missed the shot.\nTry again."
 
 place_alien()
-
 
 
 
